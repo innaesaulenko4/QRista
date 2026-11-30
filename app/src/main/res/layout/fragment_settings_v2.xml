@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fillViewport="true" android:background="?attr/colorSurface">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="16dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Проверка фишинга" android:textAppearance="@style/TextAppearance.Material3.TitleLarge"/>
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/switchYandex" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="12dp"
+            android:text="Проверять ссылку по базе Яндекса" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Адрес ссылки передаётся Яндексу для проверки на фишинг и мошенничество. Изображения QR-кодов остаются на устройстве. Локальные правила работают и без сети."
+            android:textSize="14sp" android:layout_marginTop="8dp"/>
+        <TextView android:id="@+id/connectionStatus" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="12dp"
+            android:textSize="14sp" android:textIsSelectable="true"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnTestConnection"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" android:text="Проверить подключение"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnClearCache"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Удалить сохранённые ответы"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnYandexInfo"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="О технологии Яндекс Safe Browsing"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="24dp" android:text="Тема приложения"
+            android:textAppearance="@style/TextAppearance.Material3.TitleMedium"/>
+        <RadioGroup android:id="@+id/themeGroup" android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <RadioButton android:id="@+id/themeSystem" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:text="Как в системе"/>
+            <RadioButton android:id="@+id/themeLight" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:text="Светлая"/>
+            <RadioButton android:id="@+id/themeDark" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:text="Тёмная"/>
+        </RadioGroup>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:text="@string/app_name"
+            android:gravity="center" android:textSize="13sp"/>
+    </LinearLayout>
+</ScrollView>

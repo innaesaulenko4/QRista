@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ok">#4EC27A</color>
+    <color name="warn">#F0A83A</color>
+    <color name="bad">#FF6B85</color>
+    <color name="muted">#9AA0B2</color>
+</resources>

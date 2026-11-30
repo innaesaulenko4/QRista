@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand">#4A5BD0</color>
+    <color name="brand_dark">#2F2FB0</color>
+    <color name="ok">#1F8A4C</color>
+    <color name="warn">#B26A00</color>
+    <color name="bad">#C62247</color>
+    <color name="muted">#6B7280</color>
+    <color name="white">#FFFFFF</color>
+    <color name="launcher_bg">#2D37AF</color>
+</resources>

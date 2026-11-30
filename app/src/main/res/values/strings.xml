@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">QRista</string>
+    <string name="scan_camera_qr">Сканировать камерой QR-код</string>
+    <string name="open_anyway">Всё равно перейти по ссылке</string>
+</resources>
